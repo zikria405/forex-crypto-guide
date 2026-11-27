@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ٹریڈ گائیڈ | بہترین کرپٹو ایکسچینجز اور بروکرز کا جائزہ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --secondary-color: #1e293b;
+            --accent-color: #10b981;
+            --accent-hover: #059669;
+            --bg-light: #f8fafc;
+            --white: #ffffff;
+            --text-dark: #1e293b;
+            --text-muted: #64748b;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans Arabic', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1150px;
+            margin: 0 auto;
+        }
+
+        /* ہیڈر */
+        header {
+            background-color: var(--white);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .logo span {
+            color: var(--accent-color);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+
+        .nav-links a {
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-color);
+        }
+
+        .nav-btn {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 8px 18px;
+            border-radius: 6px;
+            font-size: 0.95rem;
+            font-weight: 600;
+            transition: opacity 0.3s;
+        }
+
+        .nav-btn:hover {
+            opacity: 0.9;
+        }
+
+        /* ہیرو سیکشن */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+            color: var(--white);
+            padding: 70px 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 2.3rem;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            color: #cbd5e1;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 700;
+            transition: background-color 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .section-title h2 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 8px;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+        }
+
+        /* موازنہ ٹیبل */
+        .table-wrapper {
+            background: var(--white);
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            overflow-x: auto;
+            border: 1px solid var(--border-color);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: right;
+            min-width: 650px;
+        }
+
+        th, td {
+            padding: 18px 20px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        th {
+            background-color: #f1f5f9;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .platform-name {
+            font-weight: 700;
+            font-size: 1.1rem;
+            color: var(--primary-color);
+        }
+
+        .badge {
+            display: inline-block;
+            background-color: #dcfce7;
+            color: #166534;
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            margin-right: 8px;
+        }
+
+        .ref-btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 9px 18px;
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: background-color 0.3s;
+            white-space: nowrap;
+        }
+
+        .ref-btn:hover {
+            background-color: var(--accent-hover);
+        }
+
+        .review-link {
+            display: block;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            margin-top: 5px;
+            text-decoration: underline;
+        }
+
+        /* تھری اسٹیپ گائیڈ */
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .step-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            text-align: center;
+        }
+
+        .step-number {
+            width: 45px;
+            height: 45px;
+            background-color: var(--primary-color);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin: 0 auto 15px;
+        }
+
+        .step-card h3 {
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        .step-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+
+        /* تعلیمی گائیڈز */
+        .articles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .article-card {
+            background: var(--white);
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s;
+        }
+
+        .article-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .article-tag {
+            color: var(--accent-color);
+            font-size: 0.85rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .article-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        .article-card p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .read-more {
+            color: var(--primary-color);
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        /* فوٹر */
+        footer {
+            background-color: var(--primary-color);
+            color: #cbd5e1;
+            padding: 50px 0 25px;
+            margin-top: 40px;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .footer-links a:hover {
+            color: var(--white);
+        }
+
+        .disclaimer-box {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .copyright {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 1.7rem;
+            }
+            .hero {
+                padding: 50px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">ٹریڈ<span>گائیڈ</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">ہوم</a></li>
+                <li><a href="#compare">ٹاپ ایکسچینجز</a></li>
+                <li><a href="#steps">طریقہ کار</a></li>
+                <li><a href="#guides">تعلیمی گائیڈز</a></li>
+            </ul>
+            <a href="#compare" class="nav-btn">موازنہ دیکھیں</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>بہترین کرپٹو ایکسچینجز اور بروکرز کا غیر جانبدارانہ جائزہ</h1>
+            <p>فیس، سیکیورٹی اور مقامی ادائیگی (P2P / بینک) کے طریقوں کا موازنہ کریں اور درست رہنمائی کے ساتھ محفوظ طریقے سے شروعات کریں۔</p>
+            <a href="#compare" class="cta-btn">ٹاپ پلیٹ فارمز دیکھیں ↓</a>
+        </div>
+    </section>
+
+    <section id="compare" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>منتخب ٹریڈنگ پلیٹ فارمز کا موازنہ</h2>
+                <p>اپنی ضرورت کے مطابق پلیٹ فارم کا انتخاب کریں اور آفیشل لنک سے اکاؤنٹ بنائیں</p>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>پلیٹ فارم</th>
+                            <th>بہترین برائے</th>
+                            <th>کم از کم ڈپازٹ</th>
+                            <th>مقامی ادائیگی</th>
+                            <th>اکاؤنٹ بنائیں</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- لنک 1: Binance -->
+                        <tr>
+                            <td>
+                                <span class="platform-name">Binance</span>
+                                <span class="badge">مقبول ترین</span>
+                            </td>
+                            <td>کرپٹو اسپاٹ اور P2P ٹریڈنگ</td>
+                            <td>$10</td>
+                            <td>دستیاب (P2P)</td>
+                            <td>
+                                <a href="Https://www.binance.com/referral/earn-together/refer2earn-usdc/claim?hl=en&ref=GRO_28502_7ER8Q&utm_source=referral_entrance" target="_blank" rel="nofollow noopener" class="ref-btn">اکاؤنٹ بنائیں ↗</a>
+                                <a href="binance-review.html" class="review-link">مکمل ریویو پڑھیں</a>
+                            </td>
+                        </tr>
+
+                        <!-- لنک 2: Exness -->
+                        <tr>
+                            <td>
+                                <span class="platform-name">Exness</span>
+                                <span class="badge">تیز ودڈرا</span>
+                            </td>
+                            <td>فاریکس، گولڈ اور کموڈٹیز</td>
+                            <td>$10</td>
+                            <td>مقامی بینک / والٹ</td>
+                            <td>
+                                <a href="Https://one.exnessonelink.com/a/5u8ij9izll?source=app" target="_blank" rel="nofollow noopener" class="ref-btn">اکاؤنٹ بنائیں ↗</a>
+                                <a href="exness-review.html" class="review-link">مکمل ریویو پڑھیں</a>
+                            </td>
+                        </tr>
+
+                        <!-- لنک 3: OKX / Bybit -->
+                        <tr>
+                            <td>
+                                <span class="platform-name">OKX / Bybit</span>
+                            </td>
+                            <td>کم فیس اور کاپی ٹریڈنگ</td>
+                            <td>$10</td>
+                            <td>دستیاب (P2P)</td>
+                            <td>
+                                <a href="Https://okx.ac/join/7MV53Q66" target="_blank" rel="nofollow noopener" class="ref-btn">اکاؤنٹ بنائیں ↗</a>
+                                <a href="okx-review.html" class="review-link">مکمل ریویو پڑھیں</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section id="steps" class="section" style="background-color: #ffffff; border-top: 1px solid #e2e8f0; border-bottom: 1px solid #e2e8f0;">
+        <div class="container">
+            <div class="section-title">
+                <h2>شروعات کیسے کریں؟</h2>
+                <p>نئے صارفین کے لیے تین آسان اور محفوظ مراحل</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>پلیٹ فارم کا انتخاب</h3>
+                    <p>اوپر دیے گئے ٹیبل میں فیس اور سہولیات دیکھ کر اپنی ضرورت کے مطابق درست پلیٹ فارم منتخب کریں۔</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>رجسٹریشن اور ویریفیکیشن</h3>
+                    <p>آفیشل بٹن پر کلک کر کے اکاؤنٹ بنائیں، شناختی کارڈ سے KYC مکمل کریں اور 2FA سیکیورٹی آن کریں۔</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>سیکھ کر آغاز کریں</h3>
+                    <p>پہلے ڈیمو اکاؤنٹ یا بہت کم رقم سے سسٹم کو سمجھیں اور رسک مینجمنٹ کے اصولوں پر عمل کریں۔</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="guides" class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>تازہ ترین تعلیمی گائیڈز</h2>
+                <p>نقصان سے بچنے اور بہتر فیصلے کرنے کے لیے مفید مضامین</p>
+            </div>
+
+            <div class="articles-grid">
+                <article class="article-card">
+                    <div>
+                        <div class="article-tag">سیکیورٹی گائیڈ</div>
+                        <h3>اکاؤنٹ ہیک ہونے سے بچانے کے لیے 2FA کیسے لگائیں؟</h3>
+                        <p>گوگل آتھینٹیکیٹر (Google Authenticator) اور اینٹی فشنگ کوڈ سیٹ کرنے کا مکمل مرحلہ وار طریقہ۔</p>
+                    </div>
+                    <a href="#guides" class="read-more">مکمل مضمون پڑھیں ←</a>
+                </article>
+
+                <article class="article-card">
+                    <div>
+                        <div class="article-tag">P2P سیفٹی</div>
+                        <h3>P2P کے ذریعے خرید و فروخت میں فراڈ سے کیسے بچیں؟</h3>
+                        <p>بینک اکاؤنٹ فریز ہونے یا تھرڈ پارٹی ادائیگیوں سے بچنے کے لیے ضروری احتیاطی تدابیر۔</p>
+                    </div>
+                    <a href="#guides" class="read-more">مکمل مضمون پڑھیں ←</a>
+                </article>
+
+                <article class="article-card">
+                    <div>
+                        <div class="article-tag">بنیادی اصول</div>
+                        <h3>نئے ٹریڈرز کی 5 عام غلطیاں اور ان کا حل</h3>
+                        <p>بغیر اسٹاپ لاس اور جذباتی فیصلوں کی وجہ سے سرمایہ ضائع ہونے سے کیسے بچایا جائے۔</p>
+                    </div>
+                    <a href="#guides" class="read-more">مکمل مضمون پڑھیں ←</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-links">
+                <a href="index.html">ہوم</a>
+                <a href="#compare">موازنہ</a>
+                <a href="#steps">طریقہ کار</a>
+                <a href="#guides">گائیڈز</a>
+            </div>
+
+            <div class="disclaimer-box">
+                <strong>اہم انتباہ (Risk & Affiliate Disclaimer):</strong> کرپٹو کرنسی اور فاریکس ٹریڈنگ میں مالی نقصان کا شدید خطرہ شامل ہے اور یہ ہر سرمایہ کار کے لیے موزوں نہیں ہے۔ اس ویب سائٹ پر فراہم کردہ تمام معلومات صرف تعلیمی مقاصد کے لیے ہیں اور انہیں مالی مشورہ نہ سمجھا جائے۔ اس صفحے پر موجود کچھ لنکس ایفلی ایٹ (Referral) لنکس ہیں؛ اگر آپ ان کے ذریعے اکاؤنٹ بناتے ہیں تو آپ کو کسی اضافی فیس کے بغیر ہمیں کمیشن مل سکتا ہے۔
+            </div>
+
+            <div class="copyright">
+                © 2026 ٹریڈ گائیڈ۔ جملہ حقوق محفوظ ہیں۔
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
